@@ -12,6 +12,7 @@ modules = [
     "AddTags",
     "AddWatermark",
     "ArtifactUntaggedContent",
+    "BatchCommandLog",
     "ConvertToHtml",
     "ConvertToHtmlByPages",
     "DeleteTags",
